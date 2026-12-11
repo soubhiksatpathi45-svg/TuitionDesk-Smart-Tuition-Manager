@@ -1,0 +1,6 @@
+{
+  "name": "TuitionDesk",
+  "description": "Offline-first tuition management Android app for private teachers in India — manage students, batches, monthly fee ledgers, receipts, attendance, expenses, reports, and encrypted backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

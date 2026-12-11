@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TuitionDesk</string>
+    <string name="app_tagline">Your Tuition, Organized.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_fees">Fees</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_more">More</string>
+    <string name="privacy_notice_title">Offline-First Privacy Guarantee</string>
+    <string name="privacy_notice_body">TuitionDesk stores all student, fee, attendance, and financial records strictly on your device in a local SQLite database. No data is ever transmitted to external servers, cloud services, or third-party analytics. Backups are created and restored manually by you.</string>
+    <string name="notification_channel_name">TuitionDesk Reminders</string>
+    <string name="notification_channel_desc">Local offline reminders for upcoming fees, overdue payments, and scheduled classes.</string>
+</resources>
